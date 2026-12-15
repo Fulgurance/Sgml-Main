@@ -1,0 +1,16 @@
+ID
+    Manpage
+DATE
+    2003-11-18
+TITLE
+    Fixes syntax of Makefile.am for installation of man pages,
+DESCRIPTION
+    Fixes syntax of Makefile.am for installation of man pages,
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c584ff6e66e1d58456c07849bf96fedd3f1df0b93430f6301c4d4ab9906821dea0cbac82eada19197540b5e31f13febd04fadda5b6e2ba4b0b6ee8f0328292f7
+ORDER
+    10
+STRIPLEVEL
+    1
