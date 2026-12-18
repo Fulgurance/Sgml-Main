@@ -24,14 +24,14 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} docdir=/usr/share/doc install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} docdir=/usr/share/doc install",
                     path:       buildDirectoryPath)
     end
 
     def install
         super
 
-        if File.exists?("#{Ism.settings.rootPath}etc/sgml/catalog")
+        if File.exists?("#{rootPath}etc/sgml/catalog")
             runInstallCatalogCommand(arguments: "--remove   \
                                                 /etc/sgml/sgml-ent.cat  \
                                                 /usr/share/sgml/sgml-iso-entities-8879.1986/catalog")
