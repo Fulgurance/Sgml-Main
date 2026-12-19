@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://docbook.org/
 DEPENDENCIES
-        @Sgml-Main:Sgml-Common>=0.6.3
+    @Sgml-Main:Sgml-Common>=0.6.3
