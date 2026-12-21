@@ -1,5 +1,3 @@
-PORT
-    Sgml-Main
 NAME
     Docbook
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Schema maintained by the DocBook Technical Committee of OASIS
+    Defines the SGML vocabulary used to structure technical manuals and reference documents.
 WEBSITE
     https://docbook.org/
 DEPENDENCIES

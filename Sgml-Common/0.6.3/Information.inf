@@ -1,5 +1,3 @@
-PORT
-    Sgml-Main
 NAME
     Sgml-Common
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Tool for creating and maintaining centralized SGML catalogs
+    Installs shared SGML declarations and catalogue files for document processing tools.
 WEBSITE
     https://www.docbook.org/xml/
 DEPENDENCIES
