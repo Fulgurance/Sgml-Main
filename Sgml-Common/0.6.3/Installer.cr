@@ -4,34 +4,34 @@ class Target < ISM::Software
         super
 
         runAutoreconfCommand(   arguments:  "-f -i",
-                                path:       buildDirectoryPath)
+                                path:       buildPath)
     end
     
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr  \
+        runConfigureCommand(arguments:  "--prefix=/usr  \
                                     --sysconfdir=/etc",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} docdir=/usr/share/doc install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} docdir=/usr/share/doc install",
+                    path:       buildPath)
     end
 
     def install
         super
 
-        if File.exists?("#{rootPath}etc/sgml/catalog")
+        if pathExists?(path: "/etc/sgml/catalog", type: :target)
             runInstallCatalogCommand(arguments: "--remove   \
                                                 /etc/sgml/sgml-ent.cat  \
                                                 /usr/share/sgml/sgml-iso-entities-8879.1986/catalog")

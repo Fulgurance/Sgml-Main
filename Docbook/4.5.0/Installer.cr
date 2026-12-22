@@ -4,22 +4,22 @@ class Target < ISM::Software
         super
 
         (0..55).each do |value|
-            fileDeleteLine("#{buildDirectoryPath}/docbook.cat",58)
+            deleteFileLine(path: "#{buildPath}/docbook.cat",lineNumber: 58)
         end
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/sgml/docbook/sgml-dtd-4.5")
+        createDirectory(path: "#{stagedPath}usr/share/sgml/docbook/sgml-dtd-4.5")
 
-        copyFile(   "#{buildDirectoryPath}/docbook.cat",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/sgml/docbook/sgml-dtd-4.5/catalog")
+        copyFile(   path: "#{buildPath}/docbook.cat",
+                    targetPath: "#{stagedPath}usr/share/sgml/docbook/sgml-dtd-4.5/catalog")
 
-        copyFile(   "#{buildDirectoryPath}/*.dtd",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/sgml/docbook/sgml-dtd-4.5/")
+        copyFile(   path: "#{buildPath}/*.dtd",
+                    targetPath: "#{stagedPath}usr/share/sgml/docbook/sgml-dtd-4.5/")
 
-        copyFile(   "#{buildDirectoryPath}/*.mod",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/sgml/docbook/sgml-dtd-4.5/")
+        copyFile(   path: "#{buildPath}/*.mod",
+                    targetPath: "#{stagedPath}usr/share/sgml/docbook/sgml-dtd-4.5/")
 
-        copyFile(   "#{buildDirectoryPath}/*.dcl",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/sgml/docbook/sgml-dtd-4.5/")
+        copyFile(   path: "#{buildPath}/*.dcl",
+                    targetPath: "#{stagedPath}usr/share/sgml/docbook/sgml-dtd-4.5/")
     end
 
     def install
