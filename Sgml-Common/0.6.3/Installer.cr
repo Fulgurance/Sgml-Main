@@ -31,15 +31,13 @@ class Target < ISM::Software
     def install
         super
 
-        if pathExists?(path: "/etc/sgml/catalog", type: :target)
-            runInstallCatalogCommand(arguments: "--remove   \
-                                                /etc/sgml/sgml-ent.cat  \
-                                                /usr/share/sgml/sgml-iso-entities-8879.1986/catalog")
+        runInstallCatalogCommand(arguments: "--remove   \
+                                            /etc/sgml/sgml-ent.cat  \
+                                            /usr/share/sgml/sgml-iso-entities-8879.1986/catalog")
 
-            runInstallCatalogCommand(arguments: "--remove                   \
-                                                /etc/sgml/sgml-docbook.cat  \
-                                                /etc/sgml/sgml-ent.cat")
-        end
+        runInstallCatalogCommand(arguments: "--remove                   \
+                                            /etc/sgml/sgml-docbook.cat  \
+                                            /etc/sgml/sgml-ent.cat")
 
         runInstallCatalogCommand(arguments: "--add                  \
                                             /etc/sgml/sgml-ent.cat  \
