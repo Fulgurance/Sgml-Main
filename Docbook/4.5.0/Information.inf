@@ -10,3 +10,6 @@ WEBSITE
     https://docbook.org/
 DEPENDENCIES
     @Sgml-Main:Sgml-Common>=0.6.3
+CATALOGUES
+    Sgml | Add | /etc/sgml/sgml-docbook-dtd-4.5.cat | /usr/share/sgml/docbook/sgml-dtd-4.5/catalog
+    Sgml | Add | /etc/sgml/sgml-docbook-dtd-4.5.cat | /etc/sgml/sgml-docbook.cat

@@ -6,7 +6,7 @@ class Target < ISM::Software
         runAutoreconfCommand(   arguments:  "-f -i",
                                 path:       buildPath)
     end
-    
+
     def configure
         super
 
@@ -15,38 +15,18 @@ class Target < ISM::Software
                                  --sysconfdir=/etc",
                      path: buildPath)
     end
-    
+
     def build
         super
 
         runMakeCommand(path: buildPath)
     end
-    
+
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} docdir=/usr/share/doc install",
                     path:       buildPath)
-    end
-
-    def install
-        super
-
-        runInstallCatalogCommand(arguments: "--remove   \
-                                            /etc/sgml/sgml-ent.cat  \
-                                            /usr/share/sgml/sgml-iso-entities-8879.1986/catalog")
-
-        runInstallCatalogCommand(arguments: "--remove                   \
-                                            /etc/sgml/sgml-docbook.cat  \
-                                            /etc/sgml/sgml-ent.cat")
-
-        runInstallCatalogCommand(arguments: "--add                  \
-                                            /etc/sgml/sgml-ent.cat  \
-                                            /usr/share/sgml/sgml-iso-entities-8879.1986/catalog")
-
-        runInstallCatalogCommand(arguments: "--add                      \
-                                            /etc/sgml/sgml-docbook.cat  \
-                                            /etc/sgml/sgml-ent.cat")
     end
 
 end

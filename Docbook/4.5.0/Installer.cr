@@ -22,16 +22,4 @@ class Target < ISM::Software
                     targetPath: "#{stagedPath}usr/share/sgml/docbook/sgml-dtd-4.5/")
     end
 
-    def install
-        super
-
-        runInstallCatalogCommand(arguments: "--add                              \
-                                            /etc/sgml/sgml-docbook-dtd-4.5.cat  \
-                                            /usr/share/sgml/docbook/sgml-dtd-4.5/catalog")
-
-        runInstallCatalogCommand(arguments: "--add                              \
-                                            /etc/sgml/sgml-docbook-dtd-4.5.cat  \
-                                            /etc/sgml/sgml-docbook.cat")
-    end
-
 end

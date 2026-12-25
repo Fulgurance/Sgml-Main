@@ -21,3 +21,8 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --sysconfdir=/etc
     phases: Configure
+CATALOGUES
+    Sgml | Remove | /etc/sgml/sgml-ent.cat | /usr/share/sgml/sgml-iso-entities-8879.1986/catalog
+    Sgml | Remove | /etc/sgml/sgml-docbook.cat | /etc/sgml/sgml-ent.cat
+    Sgml | Add | /etc/sgml/sgml-ent.cat | /usr/share/sgml/sgml-iso-entities-8879.1986/catalog
+    Sgml | Add | /etc/sgml/sgml-docbook.cat | /etc/sgml/sgml-ent.cat
