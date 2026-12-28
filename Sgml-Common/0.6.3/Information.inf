@@ -10,11 +10,17 @@ WEBSITE
     https://www.docbook.org/xml/
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Autoconf>=2.72
+
     @ProgrammingTools-Main:Automake>=1.17
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
@@ -28,6 +34,9 @@ ALLOWEDARGUMENTS
     phases: Configure
 CATALOGUES
     Sgml | Remove | /etc/sgml/sgml-ent.cat | /usr/share/sgml/sgml-iso-entities-8879.1986/catalog
+
     Sgml | Remove | /etc/sgml/sgml-docbook.cat | /etc/sgml/sgml-ent.cat
+
     Sgml | Add | /etc/sgml/sgml-ent.cat | /usr/share/sgml/sgml-iso-entities-8879.1986/catalog
+
     Sgml | Add | /etc/sgml/sgml-docbook.cat | /etc/sgml/sgml-ent.cat
