@@ -10,17 +10,11 @@ WEBSITE
     https://www.docbook.org/xml/
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Autoconf>=2.72
-
     @ProgrammingTools-Main:Automake>=1.17
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
